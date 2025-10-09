@@ -3,3 +3,7 @@ main()
 {
 printf("hello");
 }
+sort()
+{}
+search()
+{}
